@@ -3,65 +3,136 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cafe Onda | 조용한 하루, 좋은 커피</title>
+<title>카페 소나무 | 자연을 담은 한 잔</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="header">
   <div class="container header__inner">
-    <div class="logo">Cafe Onda</div>
+    <div class="logo">
+      <svg class="logo__icon" viewBox="0 0 48 48" width="28" height="28" aria-hidden="true">
+        <path d="M24 4 C24 4 10 18 10 28 C10 36 16 42 24 42 C32 42 38 36 38 28 C38 18 24 4 24 4 Z" fill="#4a6b45"/>
+        <path d="M24 42 L24 46" stroke="#5c4326" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      카페 소나무
+    </div>
     <nav class="nav">
       <a href="#about">소개</a>
       <a href="#menu">메뉴</a>
+      <a href="#garden">뜰 이야기</a>
       <a href="#location">오시는 길</a>
-      <a href="#contact">문의</a>
     </nav>
   </div>
 </header>
 
 <section class="hero">
+  <svg class="hero__scene" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#f3ead4"/>
+        <stop offset="100%" stop-color="#e9dcbd"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="420" fill="url(#sky)"/>
+    <circle cx="1000" cy="90" r="55" fill="#e3b675" opacity="0.55"/>
+    <path d="M0 300 L150 190 L260 280 L400 150 L520 270 L650 170 L800 290 L950 200 L1100 280 L1200 230 L1200 420 L0 420 Z" fill="#9fae86" opacity="0.55"/>
+    <path d="M0 340 L120 260 L240 330 L380 230 L500 320 L640 240 L780 330 L920 250 L1060 330 L1200 280 L1200 420 L0 420 Z" fill="#6f8158"/>
+    <g fill="#3f5d43">
+      <path d="M120 420 L140 340 L150 340 L145 360 L165 360 L155 380 L172 380 L160 400 L178 400 L168 420 Z"/>
+      <path d="M300 420 L318 355 L327 355 L322 372 L340 372 L331 390 L346 390 L336 407 L352 407 L343 420 Z"/>
+      <path d="M980 420 L1000 340 L1010 340 L1004 360 L1024 360 L1014 380 L1032 380 L1020 400 L1038 400 L1027 420 Z"/>
+      <path d="M1120 420 L1136 358 L1144 358 L1139 374 L1155 374 L1147 390 L1161 390 L1153 405 L1167 405 L1159 420 Z"/>
+    </g>
+  </svg>
   <div class="container hero__inner">
-    <p class="hero__eyebrow">SINCE 2024</p>
-    <h1 class="hero__title">조용한 하루,<br>좋은 커피 한 잔</h1>
-    <p class="hero__desc">직접 로스팅한 원두로 내린 커피와 갓 구운 디저트를 즐겨보세요.</p>
-    <a href="#menu" class="btn">메뉴 보기</a>
+    <p class="hero__eyebrow">산 아래, 조용한 뜰</p>
+    <h1 class="hero__title">자연을 담은<br>한 잔의 쉼</h1>
+    <p class="hero__desc">솔향 가득한 뜰에서 정성껏 내린 차와 커피를 나눕니다.</p>
+    <a href="#menu" class="btn">메뉴 보러 가기</a>
   </div>
 </section>
 
 <section id="about" class="about">
   <div class="container about__inner">
-    <h2 class="section-title">About</h2>
+    <h2 class="section-title">뜰의 이야기</h2>
     <p class="section-desc">
-      Cafe Onda는 바쁜 일상 속 잠시 쉬어갈 수 있는 공간을 만듭니다.<br>
-      좋은 원두, 편안한 좌석, 따뜻한 분위기로 여러분을 기다립니다.
+      카페 소나무는 오래된 소나무 한 그루를 곁에 두고 시작되었습니다.<br>
+      한지창으로 스며드는 볕과 흙, 나무의 결을 그대로 살려<br>
+      바쁜 걸음을 잠시 내려놓을 수 있는 자리를 마련했습니다.
     </p>
+    <div class="about__badges">
+      <span class="badge">🌿 자연 재료</span>
+      <span class="badge">🍵 전통 차</span>
+      <span class="badge">🪵 나무와 흙</span>
+    </div>
   </div>
 </section>
 
 <section id="menu" class="menu">
   <div class="container">
-    <h2 class="section-title">Menu</h2>
+    <h2 class="section-title">메뉴</h2>
     <div class="menu__grid">
       <div class="menu__item">
-        <h3>아메리카노</h3>
-        <p class="menu__desc">깔끔하고 진한 에스프레소</p>
-        <span class="menu__price">4,500원</span>
+        <h3>솔잎라떼</h3>
+        <p class="menu__desc">은은한 솔향이 감도는 부드러운 라떼</p>
+        <span class="menu__price">6,000원</span>
       </div>
       <div class="menu__item">
-        <h3>카페 라떼</h3>
-        <p class="menu__desc">부드러운 우유와 에스프레소의 조화</p>
-        <span class="menu__price">5,000원</span>
-      </div>
-      <div class="menu__item">
-        <h3>바닐라 콜드브루</h3>
-        <p class="menu__desc">향긋한 바닐라향의 시원한 콜드브루</p>
+        <h3>유자차</h3>
+        <p class="menu__desc">직접 담근 유자청으로 우려낸 따뜻한 차</p>
         <span class="menu__price">5,500원</span>
       </div>
       <div class="menu__item">
-        <h3>플레인 스콘</h3>
-        <p class="menu__desc">매일 아침 구워내는 담백한 스콘</p>
-        <span class="menu__price">3,500원</span>
+        <h3>대추생강차</h3>
+        <p class="menu__desc">대추와 생강을 오래 달여낸 깊은 맛</p>
+        <span class="menu__price">6,000원</span>
+      </div>
+      <div class="menu__item">
+        <h3>흑임자라떼</h3>
+        <p class="menu__desc">고소한 흑임자와 우유의 부드러운 어우러짐</p>
+        <span class="menu__price">6,500원</span>
+      </div>
+      <div class="menu__item">
+        <h3>구운 절편</h3>
+        <p class="menu__desc">겉은 바삭, 속은 쫄깃한 전통 떡 디저트</p>
+        <span class="menu__price">4,000원</span>
+      </div>
+      <div class="menu__item">
+        <h3>핸드드립 커피</h3>
+        <p class="menu__desc">계절 원두로 내린 깊고 맑은 한 잔</p>
+        <span class="menu__price">5,000원</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="garden" class="garden">
+  <div class="container garden__inner">
+    <h2 class="section-title">뜰에서 만나는 사계</h2>
+    <div class="garden__grid">
+      <div class="garden__card">
+        <span class="garden__icon">🌸</span>
+        <h3>봄</h3>
+        <p>매화와 산수유가 뜰을 물들입니다</p>
+      </div>
+      <div class="garden__card">
+        <span class="garden__icon">🌳</span>
+        <h3>여름</h3>
+        <p>소나무 그늘 아래 시원한 바람이 붑니다</p>
+      </div>
+      <div class="garden__card">
+        <span class="garden__icon">🍁</span>
+        <h3>가을</h3>
+        <p>단풍이 창가로 붉게 물들어 듭니다</p>
+      </div>
+      <div class="garden__card">
+        <span class="garden__icon">❄️</span>
+        <h3>겨울</h3>
+        <p>고요히 눈 덮인 소나무를 마주합니다</p>
       </div>
     </div>
   </div>
@@ -69,16 +140,16 @@
 
 <section id="location" class="location">
   <div class="container location__inner">
-    <h2 class="section-title">Location</h2>
-    <p class="section-desc">서울특별시 어딘가 123, Cafe Onda</p>
+    <h2 class="section-title">오시는 길</h2>
+    <p class="section-desc">서울특별시 어딘가 123, 카페 소나무</p>
     <p class="section-desc">매일 09:00 - 22:00 (연중무휴)</p>
   </div>
 </section>
 
-<footer id="contact" class="footer">
+<footer class="footer">
   <div class="container footer__inner">
-    <p>Cafe Onda &middot; 문의: hello@cafeonda.example &middot; 02-1234-5678</p>
-    <p class="footer__copy">&copy; 2026 Cafe Onda. All rights reserved.</p>
+    <p>카페 소나무 &middot; 문의: hello@cafesonamu.example &middot; 02-1234-5678</p>
+    <p class="footer__copy">&copy; 2026 카페 소나무. All rights reserved.</p>
   </div>
 </footer>
 
